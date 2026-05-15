@@ -7,3 +7,4 @@ local.properties
 *.iml
 gradlew.bat
 composeApp/build/
+local.properties
