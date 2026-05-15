@@ -1,0 +1,9 @@
+.gradle/
+build/
+*.class
+.DS_Store
+local.properties
+.idea/
+*.iml
+gradlew.bat
+composeApp/build/
